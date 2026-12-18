@@ -51,8 +51,8 @@
 
     /* Header */
     header {
-      background: linear-gradient(90deg, var(--secondary), rgba(0,75,141,0.9));
-      color: white;
+      background: linear-gradient(90deg, #ffffff 0%, #ffffff 25%, #3a3a3a 100%);
+      color: #24323a;
       padding: 12px 20px;
       display: flex;
       align-items: center;
@@ -232,8 +232,8 @@
 
     .service-image {
       width: 100%;
-      height: 400px;
-      object-fit: cover;
+      height: auto;
+      display: block;
       border-radius: 12px;
       margin-bottom: 30px;
     }
@@ -382,7 +382,6 @@
     @media (max-width: 768px) {
       .hero h1 { font-size: 2rem; }
       .card { padding: 25px; }
-      .service-image { height: 250px; }
       .footer-inner { flex-direction: column; text-align: center; }
       nav { display: none; }
     }
@@ -448,7 +447,7 @@
 
   <div class="content">
     <div class="card">
-      <img src="Images/new_construction.jpeg" alt="New Construction Plumbing" class="service-image">
+      <img src="Images/new_construction.jpg" alt="New Construction Plumbing" class="service-image">
       
       <h2>Complete Plumbing Solutions for New Builds</h2>
       <p>When it comes to new construction, your plumbing system is the foundation of your building's comfort and functionality. At Comox Mechanical, we specialize in designing and installing complete plumbing systems that meet all building codes, exceed industry standards, and stand the test of time.</p>

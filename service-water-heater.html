@@ -51,8 +51,8 @@
 
     /* Header */
     header {
-      background: linear-gradient(90deg, var(--secondary), rgba(0,75,141,0.9));
-      color: white;
+      background: linear-gradient(90deg, #ffffff 0%, #ffffff 25%, #3a3a3a 100%);
+      color: #24323a;
       padding: 12px 20px;
       display: flex;
       align-items: center;
@@ -232,8 +232,8 @@
 
     .service-image {
       width: 100%;
-      height: 400px;
-      object-fit: cover;
+      height: auto;
+      display: block;
       border-radius: 12px;
       margin-bottom: 30px;
     }
@@ -402,7 +402,6 @@
     @media (max-width: 768px) {
       .hero h1 { font-size: 2rem; }
       .card { padding: 25px; }
-      .service-image { height: 250px; }
       .comparison { grid-template-columns: 1fr; }
       .footer-inner { flex-direction: column; text-align: center; }
       nav { display: none; }
@@ -469,7 +468,7 @@
 
   <div class="content">
     <div class="card">
-      <img src="Images/tankless-water-heater.jpeg" alt="Water Heater Installation" class="service-image">
+      <img src="Images/tankless-water-heater.jpg" alt="Water Heater Installation" class="service-image">
       
       <h2>Reliable Hot Water When You Need It</h2>
       <p>Your water heater is one of the hardest-working appliances in your home, providing hot water for showers, dishes, laundry, and more. Whether you need a new installation, replacement, or repair, Comox Mechanical has the expertise to ensure you have reliable, efficient hot water year-round.</p>
